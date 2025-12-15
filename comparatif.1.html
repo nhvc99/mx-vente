@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Comparatif 125 / 150</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #222;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 40px;
+      font-size: 2.5em;
+    }
+
+    .subtitle {
+      margin-bottom: 40px;
+      font-size: 1.2em;
+      opacity: 0.8;
+    }
+
+    .comparison {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      padding: 0 20px;
+    }
+
+    .card {
+      width: 330px;
+      background: #fdfdfd;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card img.logo {
+      height: 60px;
+      margin-bottom: 15px;
+    }
+
+    .card h2 {
+      margin-bottom: 15px;
+    }
+
+    .specs {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 1em;
+      text-align: left;
+    }
+
+    .specs li {
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .price {
+      font-size: 1.5em;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    .yamaha h2,
+    .yamaha .price { color: #005ec7; }
+    .honda h2,
+    .honda .price { color: #e4002b; }
+
+    .back {
+      display: inline-block;
+      margin: 50px 0;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: #fff;
+      background: #222;
+      transition: 0.3s;
+    }
+
+    .back:hover {
+      background: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Comparatif 125 / 150</h1>
+  <p class="subtitle">Yamaha YZ125 vs Honda CRF150R</p>
+
+  <div class="comparison">
+    <div class="card yamaha">
+      <img class="logo" src="https://static.vecteezy.com/system/resources/previews/020/975/588/non_2x/yamaha-logo-yamaha-icon-transparent-free-png.png" alt="Logo Yamaha">
+      <h2>Yamaha YZ125 2025</h2>
+      <ul class="specs">
+        <li><strong>Moteur :</strong> 2 temps – 125 cm³</li>
+        <li><strong>Démarrage :</strong> Kick</li>
+        <li><strong>Transmission :</strong> 6 vitesses</li>
+        <li><strong>Poids :</strong> 96 kg</li>
+      </ul>
+      <div class="price">8 399 €</div>
+    </div>
+
+    <div class="card honda">
+      <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Honda_Logo.svg" alt="Logo Honda">
+      <h2>Honda CRF150R 2025</h2>
+      <ul class="specs">
+        <li><strong>Moteur :</strong> 4 temps – 149 cm³</li>
+        <li><strong>Démarrage :</strong> Électrique + Kick</li>
+        <li><strong>Transmission :</strong> 6 vitesses</li>
+        <li><strong>Poids :</strong> 85 kg</li>
+      </ul>
+      <div class="price">5 999 €</div>
+    </div>
+  </div>
+
+  <a href="motocross.html" class="back">⬅ Retour au catalogue</a>
+
+</body>
+</html>

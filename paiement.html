@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Paiement – MotoShop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f8f8;
+      text-align: center;
+      color: #222;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      margin-top: 60px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      font-size: 1.1em;
+    }
+
+    input {
+      padding: 12px;
+      font-size: 1em;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      width: 100%;
+    }
+
+    button {
+      padding: 15px;
+      font-size: 1.2em;
+      background: #222;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #444;
+    }
+
+    .back {
+      display: block;
+      margin-top: 30px;
+      text-decoration: none;
+      color: #222;
+      font-size: 1em;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Paiement</h1>
+  <p>Remplissez les informations ci-dessous pour finaliser votre achat.</p>
+
+  <form action="paiement-en-cours.html" method="get">
+    <input type="text" placeholder="Nom complet" required>
+    <input type="email" placeholder="Adresse email" required>
+    <input type="text" placeholder="Numéro de carte bancaire" required>
+    <input type="text" placeholder="Date d'expiration (MM/AA)" required>
+    <input type="text" placeholder="Code de sécurité (CVV)" required>
+
+    <button type="submit">Valider le paiement</button>
+  </form>
+
+  <a href="motocross.html" class="back">⬅ Retour au catalogue motocross</a>
+</div>
+
+</body>
+</html>
